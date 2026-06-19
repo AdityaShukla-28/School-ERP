@@ -1,0 +1,82 @@
+@import './styles/tokens.css';
+@import './styles/reset.css';
+@import './styles/globals.css';
+
+:root {
+  /* Map legacy theme custom variables to new design tokens */
+  --bg: var(--color-bg-primary);
+  --surface: var(--color-bg-secondary);
+  --surface-soft: var(--color-bg-tertiary);
+  --border: var(--color-border);
+  --text: var(--color-text-secondary);
+  --text-h: var(--color-text-primary);
+  --accent: var(--color-primary);
+  --accent-bg: var(--color-primary-alpha);
+  --accent-border: var(--color-border-focus);
+  --code-bg: var(--color-bg-input);
+  --social-bg: var(--color-sidebar-hover);
+  --shadow: var(--shadow-lg);
+
+  --sans: var(--font-family);
+  --heading: var(--font-family);
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading);
+  color: var(--text-h);
+}
+
+h1 {
+  /* Fluid typography for page headers to prevent overlaps */
+  font-size: clamp(1.75rem, 4.5vw, 2.5rem);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  margin: 0 0 var(--space-md);
+}
+
+h2 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  margin: 0 0 var(--space-sm);
+}
+
+p {
+  margin: 0;
+  line-height: var(--line-height-normal);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background-color: var(--code-bg);
+  color: var(--color-primary-light);
+}
+

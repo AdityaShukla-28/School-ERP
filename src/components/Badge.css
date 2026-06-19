@@ -1,0 +1,59 @@
+/* ============================================
+   BADGE COMPONENT STYLES
+   ============================================ */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  text-transform: capitalize;
+  letter-spacing: var(--letter-spacing-wide);
+  width: fit-content;
+}
+
+.badge-pill.success {
+  background-color: var(--color-success-light);
+  color: var(--color-success);
+}
+
+.badge-pill.error {
+  background-color: var(--color-error-light);
+  color: var(--color-error);
+}
+
+.badge-pill.warning {
+  background-color: var(--color-warning-light);
+  color: var(--color-warning);
+}
+
+.badge-pill.info {
+  background-color: var(--color-info-light);
+  color: var(--color-info);
+}
+
+/* Role badge fallbacks */
+.badge-pill.platform_owner,
+.badge-pill.platform {
+  background-color: hsla(263, 70%, 65%, 0.15);
+  color: var(--color-role-platform);
+}
+
+.badge-pill.school_admin,
+.badge-pill.admin {
+  background-color: hsla(217, 91%, 60%, 0.15);
+  color: var(--color-role-school);
+}
+
+.badge-pill.teacher {
+  background-color: hsla(160, 84%, 39%, 0.15);
+  color: var(--color-role-teacher);
+}
+
+.badge-pill.parent {
+  background-color: hsla(38, 92%, 50%, 0.15);
+  color: var(--color-role-parent);
+}

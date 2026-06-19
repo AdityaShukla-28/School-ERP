@@ -1,0 +1,54 @@
+/* ============================================
+   ACADEMIC YEARS PAGE STYLES
+   ============================================ */
+.years-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-lg);
+}
+
+@media (max-width: 900px) {
+  .years-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.years-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.year-card {
+  padding: var(--space-lg);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all var(--transition-fast);
+}
+
+.year-card:hover {
+  border-color: var(--color-border-focus);
+}
+
+.year-info {
+  text-align: left;
+}
+
+.year-info h3 {
+  margin: 0 0 var(--space-2xs) 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.year-dates {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
